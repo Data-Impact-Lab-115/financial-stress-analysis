@@ -26,3 +26,6 @@ Thumbs.db
 .vscode/
 
 !data/data_dictionary.csv
+data/raw/*
+data/processed/*
+models/*
